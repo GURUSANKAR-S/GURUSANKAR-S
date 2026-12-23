@@ -1,168 +1,345 @@
-&#x20;<div align="center">
 
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:5429CF,100:00D9FF&height=220&section=header&text=GURUSANKAR%20S&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20SAP%20DEVELOPER%20%7C%20TECHNICAL%20TRAINER&descSize=14&descAlignY=60&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:050816,50:5429CF,100:00D9FF\&height=220\&section=header\&text=GURUSANKAR%20S\&fontSize=52\&fontColor=FFFFFF\&fontAlignY=38\&desc=FULL%20STACK%20DEVELOPER%20%7C%20SAP%20DEVELOPER%20%7C%20TECHNICAL%20TRAINER\&descSize=14\&descAlignY=60\&animation=twinkling)" width="100%" />
+<!-- ===================================================== -->
+<!--              GURUSANKAR S | GITHUB PROFILE             -->
+<!-- ===================================================== -->
 
-<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=00D9FF&center=true&vCenter=true&width=800&lines=Building+Digital+Experiences+%F0%9F%9A%80;Full+Stack+Web+Developer+%F0%9F%92%BB;SAP+UI5%2FFiori+Developer+%E2%9A%A1;AI+%26+Automation+Explorer+%F0%9F%A4%96;Technical+Trainer+%7C+Problem+Solver](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=2800\&pause=800\&color=00D9FF\&center=true\&vCenter=true\&width=800\&lines=Building+Digital+Experiences+%F0%9F%9A%80;Full+Stack+Web+Developer+%F0%9F%92%BB;SAP+UI5%2FFiori+Developer+%E2%9A%A1;AI+%26+Automation+Explorer+%F0%9F%A4%96;Technical+Trainer+%7C+Problem+Solver)" alt="Typing SVG" />
-\</a>
+<div align="center">
+
+<!-- ANIMATED HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:5429CF,70:00D9FF,100:050816&height=250&section=header&text=GURUSANKAR%20S&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=FULL%20STACK%20DEVELOPER%20%7C%20SAP%20DEVELOPER%20%7C%20TECHNICAL%20TRAINER&descSize=14&descAlignY=57&animation=twinkling&stroke=00D9FF&strokeWidth=1"/>
+
+<!-- ANIMATED TYPING -->
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=700&color=00D9FF&center=true&vCenter=true&width=850&height=70&lines=Hey+there!+I'm+Gurusankar+S+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;SAP+UI5+%2F+Fiori+Developer+%E2%9A%A1;AI+%26+Automation+Explorer+%F0%9F%A4%96;Technical+Trainer+%7C+Problem+Solver+%F0%9F%8E%AF;Turning+Ideas+Into+Digital+Experiences+%F0%9F%9A%80" alt="Typing SVG"/>
+</a>
 
 <br/>
 
-<a href="[https://github.com/GURUSANKAR-S](https://github.com/GURUSANKAR-S)">
-<img src="[https://komarev.com/ghpvc/?username=GURUSANKAR-S&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge](https://komarev.com/ghpvc/?username=GURUSANKAR-S\&label=PROFILE+VIEWS\&color=00D9FF\&style=for-the-badge)" />
-</a>
-<a href="[https://github.com/GURUSANKAR-S?tab=followers](https://github.com/GURUSANKAR-S?tab=followers)">
-<img src="[https://img.shields.io/github/followers/GURUSANKAR-S?label=FOLLOWERS&style=for-the-badge&color=7B2FF7](https://img.shields.io/github/followers/GURUSANKAR-S?label=FOLLOWERS\&style=for-the-badge\&color=7B2FF7)" />
-\</a>
+<!-- PROFILE BADGES -->
+<img src="https://komarev.com/ghpvc/?username=GURUSANKAR-S&label=PROFILE%20VIEWS&color=00D9FF&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/GURUSANKAR-S?label=FOLLOWERS&style=for-the-badge&color=7B2FF7&logo=github" />
+<img src="https://img.shields.io/github/stars/GURUSANKAR-S?label=TOTAL%20STARS&style=for-the-badge&color=00D9FF&logo=github" />
 
-\</div>
+<br/><br/>
+
+### 🌌 Engineering the Future, One Line at a Time.
+
+*Building intelligent applications. Exploring emerging technologies. Sharing knowledge.*
+
+<br/>
+
+<a href="https://github.com/GURUSANKAR-S">
+<img src="https://img.shields.io/badge/Explore%20My%20Repositories-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</div>
 
 ---
 
-## ⚡ WHO AM I?
+<!-- ABOUT ME -->
+
+<h2 align="center">⚡ THE DEVELOPER BEHIND THE CODE</h2>
 
 ```yaml
-name: Gurusankar S.
+name: Gurusankar S
 role: Full Stack Developer | SAP Developer | Technical Trainer
-focus:
-  - Full Stack Web Development
-  - SAP UI5 / Fiori Applications
-  - AI-powered Applications
+
+passions:
+  - Full Stack Development
+  - Enterprise Application Development
+  - SAP UI5 & Fiori
+  - Artificial Intelligence
   - Workflow Automation
-  - Programming Education
+  - Technical Mentoring
 
-currently:
-  - Building web applications
-  - Exploring AI and automation
-  - Mentoring aspiring developers
+currently_exploring:
+  - Modern Web Technologies
+  - AI-powered Applications
+  - Intelligent Automation
+  - Enterprise Solutions
 
-philosophy: "Think. Build. Debug. Innovate."
+mindset: "Think. Build. Debug. Innovate."
+
+mission: >
+  Transform innovative ideas into meaningful
+  digital experiences and empower future developers.
 ```
 
-I enjoy transforming ideas into functional digital products, developing applications, exploring emerging technologies and helping students strengthen their programming skills.
+I am passionate about developing scalable applications, solving real-world problems through technology, and exploring the intersection of software engineering, enterprise solutions, and artificial intelligence.
 
-## 🧠 MY TECH STACK
+I also enjoy teaching programming, mentoring aspiring developers, and making complex technical concepts easier to understand.
 
-\<div align="center">
+---
 
-### Frontend Development
+<!-- TECH STACK -->
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind)" />
+<h2 align="center">🧠 TECH ARSENAL</h2>
 
-### Backend & Programming
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,python,flask,c](https://skillicons.dev/icons?i=nodejs,express,python,flask,c)" />
+### 🎨 Frontend Development
 
-### SAP & Enterprise Technologies
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap&theme=dark" />
 
-\<img src="[https://img.shields.io/badge/SAP-UI5%20%7C%20Fiori-0FA6D6?style=for-the-badge&logo=sap&logoColor=white](https://img.shields.io/badge/SAP-UI5%20%7C%20Fiori-0FA6D6?style=for-the-badge\&logo=sap\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/SAP-BTP-0874C4?style=for-the-badge&logo=sap&logoColor=white](https://img.shields.io/badge/SAP-BTP-0874C4?style=for-the-badge\&logo=sap\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/SAP-Build%20Apps-6C45D9?style=for-the-badge&logo=sap&logoColor=white](https://img.shields.io/badge/SAP-Build%20Apps-6C45D9?style=for-the-badge\&logo=sap\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/OData-REST%20APIs-1677C8?style=for-the-badge](https://img.shields.io/badge/OData-REST%20APIs-1677C8?style=for-the-badge)" />
+<br/>
 
-### AI & Machine Learning
+### ⚙️ Backend & Programming
 
-\<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn,opencv](https://skillicons.dev/icons?i=tensorflow,sklearn,opencv)" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,flask,c,java&theme=dark" />
 
-### Tools & Platforms
+<br/>
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,mongodb,mysql](https://skillicons.dev/icons?i=git,github,vscode,postman,mongodb,mysql)" />
+### 🏢 SAP & Enterprise Technologies
 
-\</div>
+<img src="https://img.shields.io/badge/SAP-UI5%20%7C%20Fiori-0FA6D6?style=for-the-badge&logo=sap&logoColor=white"/>
+<img src="https://img.shields.io/badge/SAP-BTP-0874C4?style=for-the-badge&logo=sap&logoColor=white"/>
+<img src="https://img.shields.io/badge/SAP-Build%20Apps-6C45D9?style=for-the-badge&logo=sap&logoColor=white"/>
+<img src="https://img.shields.io/badge/OData-REST%20APIs-1677C8?style=for-the-badge"/>
 
-## 💼 PROFESSIONAL JOURNEY
+<br/>
 
-| Organization              | Role                        | Focus                                            |
-| ------------------------- | --------------------------- | ------------------------------------------------ |
-| ByteXL                    | Technical Trainer           | C, Python, programming and placement preparation |
-| Mist Software Solutions   | Full Stack Developer Intern | Full Stack Web Development                       |
-| Sierra Digital            | SAP Consultant              | SAP UI5/Fiori, SAP Build Apps and automation     |
-| Stigmata Techno Solutions | Web Development Intern      | React.js and Node.js                             |
+### 🤖 AI & Machine Learning
 
-## 🚀 FEATURED PROJECTS
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv&theme=dark" />
 
-\<details> \<summary>\<b>🏢 Leave Management System\</b> — SAP UI5 / Fiori\</summary>
+<br/>
+
+### 🗄️ Database & Storage
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark" />
+
+<br/>
+
+### 🛠️ Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker&theme=dark" />
+
+</div>
+
+---
+
+<!-- EXPERIENCE -->
+
+<h2 align="center">💼 PROFESSIONAL JOURNEY</h2>
+
+<table align="center">
+<tr>
+<th>Organization</th>
+<th>Role</th>
+<th>Domain</th>
+</tr>
+
+<tr>
+<td><b>ByteXL</b></td>
+<td>Technical Trainer</td>
+<td>Programming & Placement Preparation</td>
+</tr>
+
+<tr>
+<td><b>Mist Software Solutions</b></td>
+<td>Full Stack Developer Intern</td>
+<td>Full Stack Web Development</td>
+</tr>
+
+<tr>
+<td><b>Sierra Digital</b></td>
+<td>SAP Consultant</td>
+<td>SAP UI5, Fiori, Build Apps & Automation</td>
+</tr>
+
+<tr>
+<td><b>Stigmata Techno Solutions</b></td>
+<td>Web Development Intern</td>
+<td>React.js & Node.js</td>
+</tr>
+</table>
+
+---
+
+<!-- FEATURED PROJECTS -->
+
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<p align="center">
+<i>Ideas transformed into working digital solutions.</i>
+</p>
+
+<details>
+<summary><b>🏢 01. Leave Management System — SAP UI5 / Fiori</b></summary>
+
+<br/>
+
+**Enterprise employee leave management application.**
 
 - Employee leave application and management.
 - CRUD operations and JSON model binding.
-- Interactive tables, forms and validations.
-- Date range selection and user feedback.
+- Interactive tables and forms.
+- Date range selection.
+- Input validation and user feedback.
 
-\</details>
+**Technologies:** SAP UI5, SAP Fiori, JavaScript, JSON Models.
 
-\<details>
-\<summary>\<b>📰 Smart News Application\</b> — SAP Build Apps\</summary>
+</details>
+
+<details>
+<summary><b>📰 02. Smart News Application — SAP Build Apps</b></summary>
+
+<br/>
+
+**Dynamic news application with integrated backend services.**
 
 - News categories and dynamic article feeds.
 - MediaStack API integration.
 - Xano backend integration.
 - On-device storage for offline access.
 
-\</details>
+**Technologies:** SAP Build Apps, MediaStack API, Xano.
 
-\<details>
-\<summary>\<b>🤖 AI Content Moderation System\</b> — AI / NLP\</summary>
+</details>
+
+<details>
+<summary><b>🤖 03. AI Content Moderation System — AI / NLP</b></summary>
+
+<br/>
+
+**AI-based multimedia content analysis and moderation.**
 
 - Video and audio content analysis.
 - Speech-to-text using Whisper.
 - Text classification using XLM-R.
 - OCR-based detection of text in video frames.
 
-\</details>
+**Technologies:** Python, Whisper, XLM-R, OCR, NLP.
 
-\<details>
-\<summary>\<b>🧠 Parkinson's Disease Prediction\</b> — Machine Learning\</summary>
+</details>
 
-- Machine learning-based prediction.
-- Model comparison and feature preprocessing.
+<details>
+<summary><b>🧠 04. Parkinson's Disease Prediction — Machine Learning</b></summary>
+
+<br/>
+
+**Machine learning-based prediction application.**
+
+- Data preprocessing and feature engineering.
+- Machine learning model comparison.
 - XGBoost-based prediction approach.
 - Flask application integration.
 
-\</details>
+**Technologies:** Python, XGBoost, Flask, Machine Learning.
 
-\<details> \<summary>\<b>🍽️ Graze & Grain\</b> — Full Stack Web Application\</summary>
+</details>
 
-- Restaurant management application.
+<details>
+<summary><b>🍽️ 05. Graze & Grain — Full Stack Web Application</b></summary>
+
+<br/>
+
+**Modern restaurant management application.**
+
+- Restaurant management workflows.
 - Next.js-based frontend.
-- Authentication, menu and cart workflows.
+- Authentication system.
+- Menu and cart management.
 - Reservation and administration features.
 
-\</details>
+**Technologies:** Next.js, React, Node.js, Full Stack Development.
 
-## 📊 GITHUB ANALYTICS
+</details>
 
-\<div align="center">
+---
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=GURUSANKAR-S&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=GURUSANKAR-S\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+<!-- GITHUB ANALYTICS -->
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=GURUSANKAR-S&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=GURUSANKAR-S\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
 
-\<br/>
+<div align="center">
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=GURUSANKAR-S&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=GURUSANKAR-S\&theme=tokyonight\&hide_border=true)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=GURUSANKAR-S&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=050816&title_color=00D9FF&icon_color=7B2FF7&text_color=FFFFFF" />
 
-\</div>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GURUSANKAR-S&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=FFFFFF" />
 
-## 🐍 MY CONTRIBUTION JOURNEY
+<br/><br/>
 
-\</div>
+<img width="75%" src="https://streak-stats.demolab.com?user=GURUSANKAR-S&theme=tokyonight&hide_border=true&background=050816&ring=00D9FF&fire=7B2FF7&currStreakLabel=00D9FF" />
 
-## 🌐 CONNECT WITH ME
+<br/><br/>
 
-\<div align="center">
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=GURUSANKAR-S&bg_color=050816&color=00D9FF&line=7B2FF7&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
 
-\<a href="[https://www.linkedin.com/in/gurusankar-s-0b6244238](https://www.linkedin.com/in/gurusankar-s-0b6244238)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" /> \</a>
+</div>
 
-\<a href="mailto\:gurusankar250403\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+---
 
-\<a href="[https://github.com/GURUSANKAR-S](https://github.com/GURUSANKAR-S)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" /> \</a>
+<!-- CONTRIBUTION SNAKE -->
 
-\</div>
+<h2 align="center">🐍 MY CONTRIBUTION JOURNEY</h2>
 
-\<div align="center">
+<div align="center">
+
+<img alt="GitHub Contribution Snake Animation" width="100%" src="https://raw.githubusercontent.com/GURUSANKAR-S/GURUSANKAR-S/output/github-contribution-grid-snake-dark.svg" />
+
+</div>
+
+---
+
+<!-- CURRENT FOCUS -->
+
+<h2 align="center">🎯 CURRENT FOCUS</h2>
+
+<div align="center">
+
+| Area | Focus |
+|:---:|:---|
+| 💻 | Building modern full-stack applications |
+| 🏢 | Developing SAP UI5 / Fiori solutions |
+| 🤖 | Exploring AI and intelligent automation |
+| 🧠 | Learning emerging technologies |
+| 🎓 | Teaching and mentoring developers |
+
+</div>
+
+---
+
+<!-- CONNECT -->
+
+<h2 align="center">🌐 LET'S CONNECT</h2>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/gurusankar-s-0b6244238">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:gurusankar250403@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/GURUSANKAR-S">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### 💬 Open to Collaboration, Innovation & Knowledge Sharing!
+
+</div>
+
+---
+
+<!-- QUOTE -->
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+
+<br/><br/>
 
 ### ✨ "Great things are built one line of code at a time."
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:5429CF,100:050816&height=120&section=footer&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9FF,50:5429CF,100:050816\&height=120\&section=footer\&animation=twinkling)" width="100%" />
+### 🚀 THINK BIG. BUILD SMART. KEEP INNOVATING.
 
-\</div>
+</div>
+
+<!-- ANIMATED FOOTER -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:5429CF,75:00D9FF,100:050816&height=150&section=footer&animation=twinkling"/>
