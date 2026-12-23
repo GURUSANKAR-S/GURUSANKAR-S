@@ -1,18 +1,18 @@
-&#x20;\<div align="center">
+&#x20;<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:5429CF,100:00D9FF&height=220&section=header&text=GURUSANKAR%20S&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20SAP%20DEVELOPER%20%7C%20TECHNICAL%20TRAINER&descSize=14&descAlignY=60&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:050816,50:5429CF,100:00D9FF\&height=220\&section=header\&text=GURUSANKAR%20S\&fontSize=52\&fontColor=FFFFFF\&fontAlignY=38\&desc=FULL%20STACK%20DEVELOPER%20%7C%20SAP%20DEVELOPER%20%7C%20TECHNICAL%20TRAINER\&descSize=14\&descAlignY=60\&animation=twinkling)" width="100%" />
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:5429CF,100:00D9FF&height=220&section=header&text=GURUSANKAR%20S&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20SAP%20DEVELOPER%20%7C%20TECHNICAL%20TRAINER&descSize=14&descAlignY=60&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:050816,50:5429CF,100:00D9FF\&height=220\&section=header\&text=GURUSANKAR%20S\&fontSize=52\&fontColor=FFFFFF\&fontAlignY=38\&desc=FULL%20STACK%20DEVELOPER%20%7C%20SAP%20DEVELOPER%20%7C%20TECHNICAL%20TRAINER\&descSize=14\&descAlignY=60\&animation=twinkling)" width="100%" />
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=00D9FF&center=true&vCenter=true&width=800&lines=Building+Digital+Experiences+%F0%9F%9A%80;Full+Stack+Web+Developer+%F0%9F%92%BB;SAP+UI5%2FFiori+Developer+%E2%9A%A1;AI+%26+Automation+Explorer+%F0%9F%A4%96;Technical+Trainer+%7C+Problem+Solver](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=2800\&pause=800\&color=00D9FF\&center=true\&vCenter=true\&width=800\&lines=Building+Digital+Experiences+%F0%9F%9A%80;Full+Stack+Web+Developer+%F0%9F%92%BB;SAP+UI5%2FFiori+Developer+%E2%9A%A1;AI+%26+Automation+Explorer+%F0%9F%A4%96;Technical+Trainer+%7C+Problem+Solver)" alt="Typing SVG" />
+<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
+<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=00D9FF&center=true&vCenter=true&width=800&lines=Building+Digital+Experiences+%F0%9F%9A%80;Full+Stack+Web+Developer+%F0%9F%92%BB;SAP+UI5%2FFiori+Developer+%E2%9A%A1;AI+%26+Automation+Explorer+%F0%9F%A4%96;Technical+Trainer+%7C+Problem+Solver](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=2800\&pause=800\&color=00D9FF\&center=true\&vCenter=true\&width=800\&lines=Building+Digital+Experiences+%F0%9F%9A%80;Full+Stack+Web+Developer+%F0%9F%92%BB;SAP+UI5%2FFiori+Developer+%E2%9A%A1;AI+%26+Automation+Explorer+%F0%9F%A4%96;Technical+Trainer+%7C+Problem+Solver)" alt="Typing SVG" />
 \</a>
 
-\<br/>
+<br/>
 
-\<a href="[https://github.com/GURUSANKAR-S](https://github.com/GURUSANKAR-S)">
-\<img src="[https://komarev.com/ghpvc/?username=GURUSANKAR-S&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge](https://komarev.com/ghpvc/?username=GURUSANKAR-S\&label=PROFILE+VIEWS\&color=00D9FF\&style=for-the-badge)" />
-\</a>
-\<a href="[https://github.com/GURUSANKAR-S?tab=followers](https://github.com/GURUSANKAR-S?tab=followers)">
-\<img src="[https://img.shields.io/github/followers/GURUSANKAR-S?label=FOLLOWERS&style=for-the-badge&color=7B2FF7](https://img.shields.io/github/followers/GURUSANKAR-S?label=FOLLOWERS\&style=for-the-badge\&color=7B2FF7)" />
+<a href="[https://github.com/GURUSANKAR-S](https://github.com/GURUSANKAR-S)">
+<img src="[https://komarev.com/ghpvc/?username=GURUSANKAR-S&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge](https://komarev.com/ghpvc/?username=GURUSANKAR-S\&label=PROFILE+VIEWS\&color=00D9FF\&style=for-the-badge)" />
+</a>
+<a href="[https://github.com/GURUSANKAR-S?tab=followers](https://github.com/GURUSANKAR-S?tab=followers)">
+<img src="[https://img.shields.io/github/followers/GURUSANKAR-S?label=FOLLOWERS&style=for-the-badge&color=7B2FF7](https://img.shields.io/github/followers/GURUSANKAR-S?label=FOLLOWERS\&style=for-the-badge\&color=7B2FF7)" />
 \</a>
 
 \</div>
